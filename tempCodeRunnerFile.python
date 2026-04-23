@@ -1,0 +1,16 @@
+student = {
+    "name": "Karan",
+    "age": 21,
+    "course": "BSCS"
+}
+
+print(student["name"])
+print(student.get("age"))
+
+student["cgpa"] = 3.09
+student["age"] = 22
+del student["course"]
+
+print(student.keys())
+print(student.values())
+print(student.items()) 
